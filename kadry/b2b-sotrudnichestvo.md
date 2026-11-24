@@ -8,7 +8,9 @@
 
 * JDG - **Jednoosobowa Działalność Gospodarcza** — **индивидуальная предпринимательская деятельность**, аналог ИП (индивидуального предпринимателя) в других странах.
 * Sp.z.o.o - **Spółka z ograniczoną odpowiedzialnością**, что переводится как **Общество с ограниченной ответственностью (ООО)**.
-* Лицензии na wykonywanie krajowego transportu drogowego w zakresie przewozu osób taksówką + код [PKD](https://www.pkd.com.pl/wyszukiwarka/pkd/49.32.Z.html) 49.32.Z. - Działalność taksówek osobowych
+*   KOD PKD - 77.11 - если будет работать без своей лицензии
+
+    \- 49.33 - если есть своя лицензия такси
 * KOD PKD - 53.20.Z -TRANSPORT LĄDOWY ORAZ TRANSPORT RUROCIĄGOWY - для курьеров
 
 3\. Выплаты и что с него снимают - каждый день, раз в неделю.
@@ -19,9 +21,7 @@
 
 Человек у нас платит только лишь комиссию нашу. Ryczałt, ZUS и прочие налоги - на его фирме и его ответственности.
 
-4\. Бухгалтерия - вся может лечь как на человека, так и на PROMIN KSIĘGOWOŚĆ, в зависимости от его выбора. Консультация и расценки - https://www.instagram.com/promin.ksiegowosc/
-
-[t.me/ProminKsiegowosc](https://t.me/ProminKsiegowosc)
+4\. Бухгалтерия - вся может лечь как на человека, так и на PROMIN KSIĘGOWOŚĆ, в зависимости от его выбора. Консультация и расценки [t.me/ProminKsiegowosc](https://t.me/ProminKsiegowosc)
 
 \
 **Преимущества B2B для работника:**
