@@ -12,6 +12,8 @@
 * FreeNow
 * Uber Taxi
 * Uber Eats
+* Zabka Jush
+* Pyszne.pl&#x20;
 
 **Наша главная цель:**
 
