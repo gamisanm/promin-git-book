@@ -76,7 +76,6 @@
     * [Регистрация аккаунта](prilozheniya-taksi/uber-taxi/registraciya-akkaunta/README.md)
       * [Документы для регистрации](prilozheniya-taksi/uber-taxi/registraciya-akkaunta/dokumenty-dlya-registracii.md)
       * [Физическая верификация](prilozheniya-taksi/uber-taxi/registraciya-akkaunta/fizicheskaya-verifikaciya.md)
-      * [Нюансы](prilozheniya-taksi/uber-taxi/registraciya-akkaunta/nyuansy.md)
     * [Ошибки приложения](prilozheniya-taksi/uber-taxi/oshibki-prilozheniya/README.md)
       * [Необходимо обновить документы автопарка](prilozheniya-taksi/uber-taxi/oshibki-prilozheniya/neobkhodimo-obnovit-dokumenty-avtoparka.md)
       * [Добавьте или выберите автомобиль,  который можно использовать в этом городе](prilozheniya-taksi/uber-taxi/oshibki-prilozheniya/dobavte-ili-vyberite-avtomobil-kotoryi-mozhno-ispolzovat-v-etom-gorode.md)
